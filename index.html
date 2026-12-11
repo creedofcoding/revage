@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta name="description" content="REVAGE — сеть игровых серверов Minecraft. Магазин привилегий, валюты и услуг с мгновенной автовыдачей." />
+
+        <title>REVAGE — Сеть игровых серверов Minecraft</title>
+
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css" />
+
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css" />
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+
+    <body id="top">
+        <!-- НАВИГАЦИЯ -->
+        <header class="topbar sticky-top">
+            <nav class="navbar navbar-expand-xl">
+                <div class="container-fluid site-container">
+                    <a class="navbar-brand brand" href="#top">REVAGE</a>
+
+                    <div class="d-flex align-items-center gap-2 order-xl-3">
+                        <button class="btn theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">
+                            <i class="bi bi-sun" id="themeIcon"></i>
+
+                            <span id="themeLabel" class="d-none d-sm-inline">Светлая тема</span>
+                        </button>
+
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Открыть меню">
+                            <i class="bi bi-list"></i>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse order-xl-2" id="mainNavbar">
+                        <ul class="navbar-nav ms-xl-auto me-xl-3 gap-xl-2">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#top">Главная</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#shop">Магазин</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#currency">Валюта</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#services">Услуги</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Правила</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Форум</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">
+                                    <i class="bi bi-telegram me-1"></i>
+                                    Телеграм
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Группа ВК</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="container-fluid site-container pb-4">
+            <!-- ГЛАВНЫЙ БАННЕР -->
+            <section class="hero reveal mb-4">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-7">
+                        <div class="hero-text text-center text-lg-start">
+                            <div class="hero-tag justify-content-center justify-content-lg-start">
+                                <span class="status-dot"></span>
+                                СЕТЬ ИГРОВЫХ СЕРВЕРОВ MINECRAFT С МИНИ-ИГРАМИ
+                            </div>
+
+                            <h1>
+                                REVAGE —
+                                <span>СЕТЬ ИГРОВЫХ СЕРВЕРОВ</span>
+                            </h1>
+
+                            <div class="d-flex flex-wrap gap-2 mb-3 justify-content-center justify-content-lg-start">
+                                <span class="mode-pill">
+                                    <i class="bi bi-lightning-charge-fill"></i>
+                                    Грифери
+                                </span>
+
+                                <span class="mode-pill">
+                                    <i class="bi bi-tree-fill"></i>
+                                    Выживай
+                                </span>
+
+                                <span class="mode-pill">
+                                    <i class="bi bi-trophy-fill"></i>
+                                    Побеждай
+                                </span>
+                            </div>
+
+                            <p class="hero-description">Уникальный проект с мини-играми для игры с друзьями в Minecraft. Тебя ждёт адекватное комьюнити, регулярные обновления и отзывчивая команда администрации.</p>
+
+                            <div class="d-flex flex-column flex-sm-row flex-wrap gap-2 gap-sm-3 mt-4 justify-content-center justify-content-lg-start">
+                                <a class="btn primary-button" href="#shop">
+                                    <i class="bi bi-cart3"></i>
+                                    Перейти в магазин
+                                </a>
+
+                                <button class="btn ip-copy-btn" id="copyIpBtn" type="button" data-ip="mc.revage.net">
+                                    <i class="bi bi-copy"></i>
+
+                                    <span>IP: MC.REVAGE.NET</span>
+
+                                    <span class="online-badge" id="heroOnline">1 / 1000</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <div class="hero-art text-center">
+                            <img class="img-fluid" src="assets/img/art.webp" alt="Персонажи REVAGE" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- СТАТИСТИКА -->
+            <section class="mb-4">
+                <div class="row row-cols-1 row-cols-md-3 g-3">
+                    <div class="col">
+                        <div class="card stat-card h-100 reveal">
+                            <div class="stat-number-box">
+                                <i class="bi bi-people-fill"></i>
+                            </div>
+
+                            <div class="stat-info">
+                                <strong data-count="3112">0</strong>
+                                <span>Максимальный онлайн</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card stat-card h-100 reveal">
+                            <div class="stat-number-box">
+                                <i class="bi bi-controller"></i>
+                            </div>
+
+                            <div class="stat-info">
+                                <strong data-count="12">0</strong>
+                                <span>Режимов для игры</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card stat-card h-100 reveal">
+                            <div class="stat-number-box">
+                                <i class="bi bi-shield-fill-check"></i>
+                            </div>
+
+                            <div class="stat-info">
+                                <strong>
+                                    <span data-count="165.5" data-decimals="1">0</span>
+                                    K
+                                </strong>
+                                <span>Забаненных игроков</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ДИАГРАММА ОНЛАЙНА -->
+            <section class="card online-card reveal">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3">
+                    <div>
+                        <h2 class="online-title">Онлайн сервера</h2>
+                        <p class="online-sub">Динамика за последние 24 часа</p>
+                    </div>
+
+                    <div class="online-live">
+                        <span class="status-dot pulse"></span>
+
+                        <div class="online-live-info">
+                            <strong id="liveOnline">0</strong>
+                            <span id="livePercent">0% слотов занято</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart" id="onlineChart"></div>
+
+                <div class="chart-axis">
+                    <span>00:00</span>
+                    <span>06:00</span>
+                    <span>12:00</span>
+                    <span>18:00</span>
+                    <span>23:00</span>
+                </div>
+            </section>
+
+            <!-- МАГАЗИН ПРИВИЛЕГИЙ -->
+            <section id="shop" class="shop-section">
+                <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-4">
+                    <div class="section-heading">
+                        <div class="section-number">01</div>
+
+                        <div>
+                            <h2>
+                                МАГАЗИН
+                                <span>ПРИВИЛЕГИЙ</span>
+                            </h2>
+
+                            <p>Мгновенная автовыдача после оплаты. Выбери подходящий статус для комфортной игры.</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-tags d-flex flex-wrap align-items-center gap-2">
+                        <span class="quick-tags-label">Срок:</span>
+
+                        <button class="btn tag-chip active" type="button" data-filter="all" aria-pressed="true">Все</button>
+
+                        <button class="btn tag-chip" type="button" data-filter="forever" aria-pressed="false">Навсегда</button>
+
+                        <button class="btn tag-chip" type="button" data-filter="30days" aria-pressed="false">На 30 дней</button>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-3 g-xl-4" id="privilegesGrid"></div>
+            </section>
+
+            <!-- ВАЛЮТА -->
+            <section id="currency" class="shop-section">
+                <div class="section-heading mb-4">
+                    <div class="section-number">02</div>
+
+                    <div>
+                        <h2>
+                            ВАЛЮТА
+                            <span>СЕРВЕРА</span>
+                        </h2>
+
+                        <p>Пополняй баланс магической пылью и рубаксами. Чем больше рубаксов — тем ниже курс.</p>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 g-3 g-lg-4">
+                    <!-- Магическая пыль -->
+                    <div class="col">
+                        <article class="card currency-card h-100 reveal" data-kind="dust">
+                            <div class="currency-head">
+                                <img src="assets/img/dust.png" alt="Магическая пыль" />
+
+                                <div>
+                                    <h3>Магическая пыль</h3>
+
+                                    <div class="rate-chips">
+                                        <span class="rate-chip">1 пыль = 1,10 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-auto">
+                                <div class="row align-items-center g-3 mb-3">
+                                    <div class="col">
+                                        <input class="form-range" type="range" id="dustSlider" min="10" max="5000" step="10" value="500" aria-label="Количество магической пыли" />
+                                    </div>
+
+                                    <div class="col-auto">
+                                        <input class="form-control amount-input" type="number" id="dustAmount" min="10" max="5000" step="10" value="500" aria-label="Количество магической пыли" />
+                                    </div>
+                                </div>
+
+                                <div class="tier-hint" id="dustTier">Курс: 1 пыль = 1,10 ₽</div>
+
+                                <div class="currency-total">
+                                    <span>К оплате</span>
+                                    <strong id="dustTotal">550 ₽</strong>
+                                </div>
+
+                                <button class="btn primary-button w-100 open-modal-btn" type="button">
+                                    <i class="bi bi-cart3"></i>
+                                    Купить пыль
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Рубаксы -->
+                    <div class="col">
+                        <article class="card currency-card h-100 reveal" data-kind="rubax">
+                            <div class="currency-head">
+                                <img src="assets/img/coin.png" alt="Рубаксы" />
+
+                                <div>
+                                    <h3>Рубаксы</h3>
+
+                                    <div class="rate-chips">
+                                        <span class="rate-chip">10–1000: 1,00 ₽</span>
+                                        <span class="rate-chip">1001–3000: 0,70 ₽</span>
+                                        <span class="rate-chip">3001–8000: 0,50 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-auto">
+                                <div class="row align-items-center g-3 mb-3">
+                                    <div class="col">
+                                        <input class="form-range" type="range" id="rubaxSlider" min="10" max="8000" step="1" value="500" aria-label="Количество рубаксов" />
+                                    </div>
+
+                                    <div class="col-auto">
+                                        <input class="form-control amount-input" type="number" id="rubaxAmount" min="10" max="8000" step="1" value="500" aria-label="Количество рубаксов" />
+                                    </div>
+                                </div>
+
+                                <div class="tier-hint" id="rubaxTier">Курс: 1 рубакс = 1,00 ₽</div>
+
+                                <div class="currency-total">
+                                    <span>К оплате</span>
+                                    <strong id="rubaxTotal">500 ₽</strong>
+                                </div>
+
+                                <button class="btn primary-button w-100 open-modal-btn" type="button">
+                                    <i class="bi bi-cart3"></i>
+                                    Купить рубаксы
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- УСЛУГИ -->
+            <section id="services" class="shop-section">
+                <div class="section-heading mb-4">
+                    <div class="section-number">03</div>
+
+                    <div>
+                        <h2>
+                            УСЛУГИ
+                            <span>СЕРВЕРА</span>
+                        </h2>
+
+                        <p>Снятие наказаний без ожидания и разбирательств в чате.</p>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 g-3 g-lg-4" id="servicesGrid"></div>
+            </section>
+
+            <!-- ПОДДЕРЖКА -->
+            <section class="card support-card reveal">
+                <div class="d-flex align-items-start align-items-sm-center gap-3">
+                    <div class="support-icon">
+                        <i class="bi bi-headset"></i>
+                    </div>
+
+                    <div>
+                        <strong>Нужна помощь с оплатой или выбором привилегии?</strong>
+
+                        <p class="mb-0 mt-1">
+                            Напиши в нашу официальную поддержку — Telegram-бот
+
+                            <a href="https://t.me/rvgs_bot" target="_blank" rel="noopener noreferrer">
+                                @rvgs_bot
+                                <i class="bi bi-box-arrow-up-right"></i>
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ФУТЕР -->
+        <footer class="footer">
+            <div class="container-fluid site-container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="footer-brand">REVAGE</div>
+
+                        <p>
+                            Сеть игровых серверов Minecraft
+                            <br />
+                            1.8 – 1.21
+                        </p>
+                    </div>
+
+                    <div class="col">
+                        <p>Copyright © 2026 Revage</p>
+                        <p>ИП Скориков Егор Олегович</p>
+                        <p>ИНН 615532836648</p>
+                        <p>ОГРНИП 324619600233945</p>
+
+                        <a href="mailto:admin@revage.net">
+                            <i class="bi bi-envelope me-1"></i>
+                            admin@revage.net
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#">Договор Оферты</a>
+
+                        <a href="#">Политика конфиденциальности</a>
+                    </div>
+
+                    <div class="col">
+                        <p>
+                            Разработка от
+                            <a class="d-inline" href="#">ange1maycare x jus_iljas</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Кнопка возврата наверх -->
+        <button class="to-top" id="toTopBtn" type="button" aria-label="Вернуться наверх">
+            <i class="bi bi-chevron-up"></i>
+        </button>
+
+        <!-- МОДАЛЬНОЕ ОКНО ПОКУПКИ -->
+        <div class="modal fade" id="purchaseModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-fullscreen-sm-down">
+                <div class="modal-content purchase-modal">
+                    <div class="modal-header">
+                        <h3 class="modal-title fs-5" id="modalTitle">Покупка привилегии</h3>
+
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <div class="modal-icon">
+                            <img id="modalIconImg" src="assets/img/sword.png" alt="" />
+                        </div>
+
+                        <p id="modalSubtitle" class="modal-subtitle text-center"></p>
+
+                        <form id="purchaseForm" novalidate>
+                            <ul class="modal-perks d-none" id="modalPerks"></ul>
+
+                            <div class="mb-3">
+                                <label class="form-label" for="playerNick">Игровой никнейм</label>
+
+                                <input class="form-control" id="playerNick" type="text" placeholder="Steve" autocomplete="off" maxlength="16" required />
+
+                                <div class="invalid-feedback">Укажи игровой никнейм.</div>
+                            </div>
+
+                            <div class="order-line d-none" id="orderQtyLine">
+                                <span>Количество</span>
+                                <strong id="modalQty"></strong>
+                            </div>
+
+                            <div class="order-line" id="orderUnitLine">
+                                <span id="orderUnitLabel">Срок</span>
+                                <strong id="modalUnit"></strong>
+                            </div>
+
+                            <div class="my-3">
+                                <label class="form-label" for="promoInput">Промокод</label>
+
+                                <div class="input-group">
+                                    <input class="form-control" id="promoInput" type="text" placeholder="Введите промокод" autocomplete="off" />
+
+                                    <button class="btn outline-button" type="button" id="applyPromo">Применить</button>
+                                </div>
+
+                                <div class="promo-msg mt-2" id="promoMsg" aria-live="polite"></div>
+                            </div>
+
+                            <div class="modal-summary">
+                                <div class="sum-row d-none mb-2" id="discountRow">
+                                    <span id="discountLabel">Скидка по промокоду</span>
+
+                                    <strong id="modalDiscount"></strong>
+                                </div>
+
+                                <div class="sum-row total">
+                                    <span>К оплате</span>
+                                    <strong id="modalPrice">149 ₽</strong>
+                                </div>
+                            </div>
+
+                            <button class="btn primary-button w-100 mt-3" type="submit">
+                                <i class="bi bi-credit-card"></i>
+                                Перейти к оплате
+                            </button>
+
+                            <p class="modal-note mb-0">
+                                <i class="bi bi-shield-lock me-1"></i>
+                                Оплата защищена. Выдача — автоматически в течение 1 минуты.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- УВЕДОМЛЕНИЯ -->
+        <div class="toast-container position-fixed bottom-0 end-0 p-3">
+            <div class="toast revage-toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+                <div class="d-flex align-items-center">
+                    <div class="toast-body">
+                        <i class="bi bi-info-circle-fill me-2"></i>
+                        <span id="toastMessage"></span>
+                    </div>
+
+                    <button class="btn-close me-3 m-auto" type="button" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap JS -->
+        <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Custom JS -->
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>
